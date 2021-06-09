@@ -3,3 +3,8 @@ https://wikidocs.net/230
 
 정규 표현식
 https://soooprmx.com/archives/7718
+
+gson 관련 사이트
+obj-> json https://yookeun.github.io/java/2017/05/27/java-gson/
+jetty 관련 사이트
+json response https://www.programcreek.com/java-api-examples/?api=org.eclipse.jetty.server.Response
